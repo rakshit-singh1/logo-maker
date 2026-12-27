@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/logo-maker/sw.js', { scope: '/logo-maker/' })})}
